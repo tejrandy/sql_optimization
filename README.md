@@ -1,12 +1,12 @@
-# ⚡ SQL Server — Optimización de Consultas para DWH
+# SQL Server — Optimización de Consultas para DWH
 
 Colección de patrones de optimización SQL aplicados en entornos de Data Warehouse sobre SQL Server 2019. Cada ejemplo incluye la versión original lenta, la versión optimizada y la explicación de la mejora.
 
-## 🎯 Contexto
+## Contexto
 
 Consultas reales (anonimizadas) utilizadas para reportes ejecutivos diarios sobre tablas de millones de registros en el DWH de una institución financiera.
 
-## 📁 Contenido
+## Contenido
 
 ```
 sql-optimization-dwh/
@@ -19,7 +19,7 @@ sql-optimization-dwh/
 └── 06_performance_tips.sql      # Tips y anti-patrones comunes
 ```
 
-## ✅ Principios Aplicados
+## Principios Aplicados
 
 - Evitar `SELECT *` en producción
 - Preferir JOINs sobre subconsultas correlacionadas
